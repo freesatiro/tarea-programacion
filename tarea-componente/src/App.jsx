@@ -35,7 +35,7 @@ export default function App() {
         <h2>Componente Datos</h2>
         <div style={{ display: 'flex', flexDirection: 'column', gap: '15px' }}>
           <div>
-            <label>Nombre Producto: </label>
+            <label>Nombre(s) Producto(s): </label>
             <input 
               type="text" 
               value={nombre} 
